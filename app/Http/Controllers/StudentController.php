@@ -5,21 +5,23 @@ use Illuminate\Http\Request;
 
 class StudentController extends Controller
 {
-    public function index(){
+    public function index()
+    {
+        $students = [
+            [
+                'name' => 'Wahyudi',
+                'major' => 'Informatika',
+                'age' => 22,
+                'courses' => ['Pemrograman Web', 'Database', 'Cloud Computing'],
+            ],
+            [
+                'name' => 'Siti',
+                'major' => 'Sistem Informasi',
+                'age' => 21,
+                'courses' => ['UI/UX Design', 'Manajemen Proyek', 'IoT'],
+            ],
+        ];
 
         return view('students.index', compact('students'));
     }
-    public function login(){
-        return view('students.login');
-    }
-    public function register(){
-        return view('students.register');
-    }
-    public function pencegahan(){
-        return view('students.pencegahan');
-    }
-    public function dashboard(){
-        return view('students.dashboard');
-    }
 }
-
